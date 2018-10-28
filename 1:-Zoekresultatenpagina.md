@@ -11,4 +11,10 @@ Er worden telkens maximaal tien resultaten opgehaald. Om de volgende resultaten 
 ![Paginering](https://raw.githubusercontent.com/SijmenSchoon/goeievraagle/master/report/serp_pagination.png)
 
 ## Evaluatie
-Momenteel maak ik geen gebruik van de highlight-functionaliteit van Elasticsearch. Dit zou een betere beschrijving geven, aangezien Elasticsearch hier aangeeft waar de termen in de tekst voorkomen.
+De zoekresultatenpagina ziet er goed uit naar mijn idee. Er zijn wel wat kleine verbeteringen mogelijk:
+
+- Momenteel maak ik geen gebruik van de highlight-functionaliteit van Elasticsearch. Dit zou een betere beschrijving geven, aangezien Elasticsearch hier aangeeft waar de termen in de tekst voorkomen.
+
+- Er is geen auto-complete van de zoekterm. Ik ben niets tegengekomen in Elasticsearch, maar het zal vast mogelijk zijn.
+
+- Er is geen "Bedoelde je XYZ"-optie. Dit is mogelijk met Elasticsearch.
