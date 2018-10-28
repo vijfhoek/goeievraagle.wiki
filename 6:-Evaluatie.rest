@@ -73,3 +73,6 @@ P\@10-resultaten
 |**Gemiddeld**|**80%**         |**60%**       |
 +-------------+----------------+--------------+
 
+Conclusie
+---------
+Al met al ben ik ontzettend tevreden met de resultaten van Goeievraagle. In de resultaten zal niet heel veel verbetering meer te behalen zijn. Wel zouden er nog wat verbeteringen gebruikersinterface gemaakt kunnen worden, maar dat valt buiten de scope van de opdracht.
