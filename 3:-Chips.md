@@ -7,6 +7,6 @@ We zijn op zoek naar waarom de oplader van onze laptop het niet doet. We beginne
 
 ![Voor](https://raw.githubusercontent.com/SijmenSchoon/goeievraagle/master/report/chips_before.png)
 
-Dit is niet wat we zoeken. Gelukkig is er een chip met de term *"laptop"*, die, als we er op klikken, de volgende resultaten heeft:
+Dit is niet wat we zoeken. Gelukkig is er een chip met de term *"laptop"*, die, als we er op klikken, voor de volgende resultaten zorgt:
 
 ![Na](https://raw.githubusercontent.com/SijmenSchoon/goeievraagle/master/report/chips_after.png)
