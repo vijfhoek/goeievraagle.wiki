@@ -1,7 +1,7 @@
 ## "Groep"
 Sijmen Schoon (11055987)
 
-*Ik heb dit project in mijn eentje gedaan aangezien ik niemand kon vinden die nog geen groepje had.*
+*Ik heb dit project alleen gedaan.*
 
 ## Installatie
 Voor installatie-instructies, zie de [README.md](https://github.com/SijmenSchoon/goeievraagle/blob/master/README.md) in de hoofdmap van het project.
