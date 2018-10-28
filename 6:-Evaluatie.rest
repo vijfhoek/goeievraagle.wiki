@@ -1,0 +1,69 @@
+*Aangezien ik in mijn eentje was, heb ik niet veel tijd gehad voor de evaluatie van mijn zoekmachine. Ook ontbreekt Cohens Kappa-score, omdat ik geen groepsgenoten had om het oneens mee te zijn..*
+
+Ik heb een paar typische query's bedacht op basis van het soort vraag dat veel op Goeievraag gesteld werd gedurende de periode waarin de dataset genomen is. Hier heb ik de P@10 voor berekend, en die vergeleken met DuckDuckGo.
+
+Let wel dat de vergelijking met DuckDuckGo niet helemaal eerlijk is. DuckDuckGo heeft hoogstwaarschijnlijk geen volledige index van Goeievraag, en de dataset van Goeievraagle slechts tot 2013 gaat.
+
+Query's
+-------
+
+```xml
+<topic number="0">
+    <query>aspartaam ongezond</query>
+    <description>Uitvinden of de geruchten dat aspartaam ongezond is, waar zijn.</description>
+</topic>
+
+<topic number="1">
+    <query>glas wijn per dag gezond</query>
+    <description>De claim dat X glazen wijn per dag gezond zijn, onderzoeken.</description>
+</topic>
+
+<topic number="2">
+    <query>welk merk oordopjes</query>
+    <description>
+        Je bent op zoek naar nieuwe oordopjes, en je wil weten welk merk.
+    </description>
+</topic>
+
+<topic number="3">
+    <query>vergaat de wereld in 2012</query>
+    <description>
+        Onderzoeken of de wereld inderdaad in 2012 vergaat (een flink deel van de dataset 
+        komt uit deze tijd).
+    </description>
+</topic>
+
+<topic number="4">
+    <query>glas wijn per dag gezond</query>
+    <description>
+        Je twijfelt tussen een Xbox 360 en een PlayStation 4 (de PS4 en XB1 zijn nog niet uit).
+    </description>
+</topic>
+```
+
+P\@10-resultaten
+----------------
+
++-------------+----------------+--------------+
+|             |**Goeievraagle**|**DuckDuckGo**|
++-------------+----------------+--------------+
+|"aspartaam   |100%            |90%           |
+|ongezond"    |                |              |
++-------------+----------------+--------------+
+|"glas wijn   |60%             |50%           |
+|per dag      |                |              |
+|ongezond"    |                |              |
++-------------+----------------+--------------+
+|"welk merk   |50%             |30%           |
+|oordopjes"   |                |              |
++-------------+----------------+--------------+
+|"vergaat     |100%            |80%           |
+|de wereld    |                |              |
+|in 2012"     |                |              |
++-------------+----------------+--------------+
+|"xbox 360    |90%             |50%           |
+|vs ps3"      |                |              |
++-------------+----------------+--------------+
+|**Gemiddeld**|**80%**         |**60%**       |
++-------------+----------------+--------------+
+
