@@ -25,22 +25,24 @@ Query's
 <topic number="2">
     <query>welk merk oordopjes</query>
     <description>
-        Je bent op zoek naar nieuwe oordopjes, en je wil weten welk merk.
+        Je bent op zoek naar nieuwe oordopjes, en je wil weten welk 
+        merk.
     </description>
 </topic>
 
 <topic number="3">
     <query>vergaat de wereld in 2012</query>
     <description>
-        Onderzoeken of de wereld inderdaad in 2012 vergaat (een flink deel van de dataset 
-        komt uit deze tijd).
+        Onderzoeken of de wereld inderdaad in 2012 vergaat (een flink
+        deel van de dataset komt uit deze tijd).
     </description>
 </topic>
 
 <topic number="4">
     <query>glas wijn per dag gezond</query>
     <description>
-        Je twijfelt tussen een Xbox 360 en een PlayStation 4 (de PS4 en XB1 zijn nog niet uit).
+        Je twijfelt tussen een Xbox 360 en een PlayStation 4 (de PS4 
+        en XB1 bestaan nog niet in 2012).
     </description>
 </topic>
 ```
