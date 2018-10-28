@@ -1,1 +1,1 @@
-Welcome to the goeievraagle wiki!
+Welcome to the goeievraagle wiki! Since the assignment was in Dutch, the rest of the wiki will be in Dutch.
