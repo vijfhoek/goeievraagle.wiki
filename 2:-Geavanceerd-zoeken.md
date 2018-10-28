@@ -5,4 +5,4 @@ Ik hou het hier bij links naar de documentatie van Elasticsearch - zij kunnen he
 ## Evaluatie
 Het gebruikmaken van de query-string-query-functionaliteit is de snelste manier om geavanceerd zoeken te implementeren voor Elasticsearch.
 
-Het zou eventueel nog mogelijk zijn om velden toe te voegen voor een paar belangrijke onderdelen van geavanceerd zoeken, maar ook Google heeft deze optie verstopt en promoot het gebruik van de keywords in de zoekbalk.
+Het zou eventueel nog mogelijk zijn om velden toe te voegen voor een paar belangrijke onderdelen van geavanceerd zoeken, maar ook Google heeft deze optie in een menuutje verstopt en promoot het gebruik van de keywords in de zoekbalk.
