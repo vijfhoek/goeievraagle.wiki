@@ -11,5 +11,6 @@ De diapresentatie is te vinden op [Google Slides](https://docs.google.com/presen
 
 ## Stappen
 
-1. (Zoekresultatenpagina)[https://github.com/SijmenSchoon/goeievraagle/wiki/1:-Zoekresultatenpagina]
-2. (Geavanceerd zoeken)[https://github.com/SijmenSchoon/goeievraagle/wiki/2:-Geavanceerd-zoeken]
+1. [Zoekresultatenpagina](https://github.com/SijmenSchoon/goeievraagle/wiki/1:-Zoekresultatenpagina)
+2. [Geavanceerd zoeken](https://github.com/SijmenSchoon/goeievraagle/wiki/2:-Geavanceerd-zoeken)
+3. [Chips](https://github.com/SijmenSchoon/goeievraagle/wiki/3:-Chips) (word-cloud)
