@@ -10,12 +10,16 @@ Query's
 ```xml
 <topic number="0">
     <query>aspartaam ongezond</query>
-    <description>Uitvinden of de geruchten dat aspartaam ongezond is, waar zijn.</description>
+    <description>
+        Uitvinden of de geruchten dat aspartaam ongezond is, waar zijn.
+    </description>
 </topic>
 
 <topic number="1">
     <query>glas wijn per dag gezond</query>
-    <description>De claim dat X glazen wijn per dag gezond zijn, onderzoeken.</description>
+    <description>
+        De claim dat X glazen wijn per dag gezond zijn, onderzoeken.
+    </description>
 </topic>
 
 <topic number="2">
