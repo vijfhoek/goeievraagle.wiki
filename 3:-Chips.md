@@ -2,8 +2,6 @@ Goeievraagle maakt, net als bijvoorbeeld de Google Images-resultatenpagina, gebr
 
 Zodra er op een chip geklikt wordt, zal de query uitgebreid worden met de term op de chip na de `+`-operator (dus bijvoorbeeld `oplader +telefoon`). Dit verbetert zowel de totale recall als de precisie van de topresultaten.
 
-Ik heb voor chips gekozen in plaats van de voorgestelde word-cloud omdat de chips in een zoekmachine simpeler in gebruik zijn, en minder ruimte in beslag nemen - het is niet voor niets dat ~Goeievraagles grote concurrent~ 's werelds grootste zoekmachine Google hier ook gebruik van maakt.
-
 ## Voorbeeld
 We zijn op zoek naar waarom de oplader van onze laptop het niet doet. We beginnen met het intypen van de query *"oplader"*. Dit resulteert in veel vragen over opladers van telefoons:
 
@@ -12,3 +10,6 @@ We zijn op zoek naar waarom de oplader van onze laptop het niet doet. We beginne
 Dit is niet wat we zoeken. Gelukkig is er een chip met de term *"laptop"*, die, als we er op klikken, voor de volgende resultaten zorgt:
 
 ![Na](https://raw.githubusercontent.com/SijmenSchoon/goeievraagle/master/report/chips_after.png)
+
+## Evaluatie
+Ik ben voor deze stap niet exact voor een wordcloud gegaan. Ik heb in plaats daarvoor voor chips gekozen omdat ze (naar mijn mening) simpeler in gebruik zijn en minder ruimte in beslag nemen - het is niet voor niets dat Google hier ook gebruik van maakt.
